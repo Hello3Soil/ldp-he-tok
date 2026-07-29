@@ -1,0 +1,16 @@
+{
+  "scheme": "Paillier",
+  "n_length": 1024,
+  "dim": 2000,
+  "n_client": 8,
+  "eps_demo": 1.0,
+  "keygen_s": 0.09257959999376908,
+  "enc_total_s": 205.9188037000713,
+  "enc_per_client_s": 25.73985046250891,
+  "agg_s": 0.6609320000279695,
+  "dec_s": 8.463132100005168,
+  "ct_bytes_total": 4092343,
+  "ct_kb_per_client": 499.5535888671875,
+  "max_abs_err": 3.637978807091713e-12,
+  "plain_agg_s": 9.999959729611874e-06
+}

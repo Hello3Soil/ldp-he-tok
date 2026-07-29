@@ -1,0 +1,17 @@
+NOTICE
+======
+
+本目录下的三个文件为 WikiText-2 数据集（原始版，Salesforce）的未修改副本：
+
+- wikitext2-train.parquet
+- wikitext2-valid.parquet
+- wikitext2-test.parquet
+
+原始来源：HuggingFace `Salesforce/wikitext`（config: wikitext-2-raw-v1）
+
+数据集版权归原作者及 Salesforce 所有，依据 Creative Commons
+Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）许可再分发：
+https://creativecommons.org/licenses/by-sa/4.0/
+
+再分发目的仅为课程报告的学术复现；上述文件不适用本仓库代码的
+MIT 许可（见上级目录 LICENSE）。

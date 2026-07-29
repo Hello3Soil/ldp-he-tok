@@ -1,0 +1,9 @@
+# 已按实测环境锁定精确版本（逐位复现所有表格数值所需）
+# 实测环境：Python 3.11, Windows x86-64；如需宽松安装可将 == 改为 >=
+numpy==2.3.3
+pandas==2.3.3
+pyarrow==25.0.0
+scikit-learn==1.7.2
+matplotlib==3.10.7
+tokenizers==0.23.1
+phe==1.5.0
